@@ -1,0 +1,17 @@
+{
+  "name": "cerveau",
+  "version": "0.1.0",
+  "author": { "name": "Diablo" },
+  "license": "MIT",
+  "description": "Garde l'utile de vos conversations dans une fiche par projet, puis les archive. / Keeps what matters from your conversations in one note per project, then archives them.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "langue": {
+      "type": "string",
+      "title": "Langue / Language",
+      "description": "Langue du panneau / Panel language",
+      "options": ["en", "fr"],
+      "default": "en"
+    }
+  }
+}

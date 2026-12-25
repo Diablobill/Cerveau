@@ -1,0 +1,5 @@
+{
+  "name": "cerveau",
+  "owner": { "name": "Diablo" },
+  "plugins": [{ "name": "cerveau", "source": "./", "description": "Mémoire par projet tirée de vos conversations / Per-project memory from your conversations" }]
+}
